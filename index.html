@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LaneTransit Storage and Transport</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Arial,sans-serif;
+background:#f4f4f4;
+color:#222;
+line-height:1.6;
+}
+header{
+background:#0b1f3a;
+color:white;
+padding:20px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+}
+.logo{
+display:flex;
+align-items:center;
+gap:15px;
+}
+.logo img{
+width:60px;
+height:60px;
+border-radius:10px;
+}
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+.hero{
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1400');
+background-size:cover;
+background-position:center;
+color:white;
+padding:120px 20px;
+text-align:center;
+}
+.hero h1{
+font-size:52px;
+margin-bottom:20px;
+}
+.hero p{
+font-size:22px;
+max-width:800px;
+margin:auto;
+}
+.btn{
+display:inline-block;
+margin-top:30px;
+background:#d4af37;
+color:black;
+padding:14px 28px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+}
+.container{
+max-width:1200px;
+margin:auto;
+padding:70px 20px;
+}
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:38px;
+color:#0b1f3a;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.card h3{
+margin-bottom:15px;
+color:#0b1f3a;
+}
+.why{
+background:#0b1f3a;
+color:white;
+}
+.why ul{
+max-width:700px;
+margin:auto;
+font-size:20px;
+}
+.why li{
+margin-bottom:15px;
+}
+.quote-form{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+max-width:700px;
+margin:auto;
+}
+input, textarea{
+width:100%;
+padding:14px;
+margin-top:15px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+button{
+margin-top:20px;
+background:#d4af37;
+padding:14px 20px;
+border:none;
+border-radius:5px;
+font-weight:bold;
+cursor:pointer;
+}
+.testimonials{
+background:#fafafa;
+}
+.testimonial{
+background:white;
+padding:25px;
+border-left:5px solid #d4af37;
+border-radius:5px;
+}
+footer{
+background:#111;
+color:white;
+padding:40px 20px;
+text-align:center;
+}
+footer p{
+margin:8px 0;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.png" alt="Logo">
+<div>
+<h2>LaneTransit</h2>
+<p>Storage and Transport</p>
+</div>
+</div>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#quote">Quote</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Safe Piano Moving & Nationwide Storage</h1>
+<p>Professional piano moving, climate-controlled storage, and nationwide transport services across the United States.</p>
+<a href="#quote" class="btn">Get Free Quote</a>
+</section>
+
+<section class="container" id="services">
+<h2 class="section-title">Main Services</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Piano Moving</h3>
+<p>Expert handling for upright, baby grand, and concert grand pianos.</p>
+</div>
+
+<div class="card">
+<h3>Climate-Controlled Storage</h3>
+<p>Secure and monitored storage facilities designed to protect valuable instruments.</p>
+</div>
+
+<div class="card">
+<h3>Nationwide Shipping</h3>
+<p>Door-to-door delivery services across all U.S. states.</p>
+</div>
+
+<div class="card">
+<h3>Commercial Relocation</h3>
+<p>Reliable transport solutions for schools, churches, studios, and concert halls.</p>
+</div>
+
+<div class="card">
+<h3>Packing & Crating</h3>
+<p>Professional wrapping and custom crating for maximum protection.</p>
+</div>
+
+<div class="card">
+<h3>White-Glove Delivery</h3>
+<p>Premium handling and placement services for delicate instruments.</p>
+</div>
+</div>
+</section>
+
+<section class="container why">
+<h2 class="section-title" style="color:white;">Why Choose Us</h2>
+<ul>
+<li>Licensed & Insured Nationwide Movers</li>
+<li>Experienced Piano Specialists</li>
+<li>Affordable Long-Distance Rates</li>
+<li>24/7 Customer Support</li>
+<li>GPS Shipment Tracking</li>
+<li>Climate-Controlled Storage Facilities</li>
+</ul>
+</section>
+
+<section class="container" id="quote">
+<h2 class="section-title">Request a Quote</h2>
+
+<div class="quote-form">
+<form>
+<input type="text" placeholder="Full Name">
+<input type="email" placeholder="Email Address">
+<input type="text" placeholder="Phone Number">
+<input type="text" placeholder="Pickup Address">
+<input type="text" placeholder="Delivery Address">
+<textarea rows="6" placeholder="Describe your moving or storage needs"></textarea>
+<button type="submit">Request Quote</button>
+</form>
+</div>
+</section>
+
+<section class="container testimonials">
+<h2 class="section-title">Testimonials</h2>
+
+<div class="grid">
+<div class="testimonial">
+<p>"LaneTransit moved my baby grand piano safely from Texas to Florida without a scratch."</p>
+<strong>- Sarah M.</strong>
+</div>
+
+<div class="testimonial">
+<p>"Very professional team and excellent storage service."</p>
+<strong>- Michael R.</strong>
+</div>
+
+<div class="testimonial">
+<p>"Fast nationwide delivery and great communication throughout the process."</p>
+<strong>- James T.</strong>
+</div>
+</div>
+</section>
+
+<footer id="contact">
+<h2>LaneTransit Storage and Transport</h2>
+<p>6805 Sands Point Dr, Houston, TX, 77074</p>
+<p>Phone: 9032821476</p>
+<p>Email: support@lanetransit.com</p>
+<p>Nationwide Piano Moving & Storage Services</p>
+<p>© 2026 LaneTransit Storage and Transport</p>
+</footer>
+
+</body>
+</html>
